@@ -1,0 +1,11 @@
+Buenas!! Ingresar en cada carpeta(1,2 o 3) y ejecutar los siguientes comandos para la simulacion y la generacion de los graficos correspondientes.
+
+Carpeta 1>   	chmod +x ejecutar_todo_1.sh
+		./ejecutar_todo_1.sh
+
+
+Carpeta 2> 	chmod +x ejecutar_todo_2.sh
+		./ejecutar_todo_2.sh
+
+Carpeta 3> 	chmod +x ejecutar_todo_3.sh
+		./ejecutar_todo_3.sh
